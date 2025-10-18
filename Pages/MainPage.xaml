@@ -1,0 +1,96 @@
+﻿<Page x:Class="FilmReview.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:FilmReview.Pages"
+      xmlns:adv="clr-namespace:FilmReview.UiElements"
+      mc:Ignorable="d" 
+      d:DesignHeight="1000" d:DesignWidth="800"
+      Title="MainPage">
+    
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+    <Grid Margin="30">
+            
+        
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <StackPanel Grid.Row="0">
+            <TextBlock Name="SelectGenres"
+               Margin="10,15,0,0" 
+               FontSize="14" Foreground="#FFEBE5CD" FontFamily="Hyperspace_Cyrillic">
+            <Run Text="Select * from" />
+            <Run Text="Жанры" FontSize="28" FontWeight="Black"/>
+            <Run Text="Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from" />
+            </TextBlock>
+            <Border Margin="10,0,10,10"
+            Style="{StaticResource BackgroundBorder}"
+            CornerRadius="7"
+            Height="80">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+
+                        <Button Grid.Column="0" Style="{StaticResource LeftButton}" Click="HorrorButon">
+                            <TextBlock  Text="Хоррор" Foreground="#FFEBE5CD" FontSize="22" VerticalAlignment="Center" HorizontalAlignment="Center" FontFamily="Rubik Wet Paint"/>
+                        </Button>
+                        <Button Grid.Column="1" Style="{StaticResource SquareButton}" Click="ComedyButon">
+                            <TextBlock  Text="Комедия" Foreground="#FFEBE5CD" FontSize="22" VerticalAlignment="Center" HorizontalAlignment="Center" FontFamily="Shantell Sans"/>
+                        </Button>
+                        <Button Grid.Column="2" Style="{StaticResource SquareButton}" Click="DramaButon">
+                            <TextBlock  Text="Драма" Foreground="#FFEBE5CD" FontSize="28" VerticalAlignment="Center" HorizontalAlignment="Center" FontFamily="Monotype Corsiva Regular"/>
+                        </Button>
+                        <Button Grid.Column="3" Style="{StaticResource SquareButton}" Click="ActionButon">
+                            <TextBlock Text="Боевик" Foreground="#FFEBE5CD" FontSize="16" VerticalAlignment="Center" HorizontalAlignment="Center" FontFamily="Rubik Mono One"/>
+                        </Button>
+                        <Button Grid.Column="4" Style="{StaticResource SquareButton}" Click="DetectiveButon">
+                            <TextBlock Text="Детектив" Foreground="#FFEBE5CD" FontSize="22" VerticalAlignment="Center" HorizontalAlignment="Center" FontFamily="Ruda"/>
+                        </Button>
+                        <Button Grid.Column="5" Style="{StaticResource RightButton}" Click="FantasticButon">
+                            <TextBlock Text="Фантастика" Foreground="#FFEBE5CD" FontSize="16" VerticalAlignment="Center" HorizontalAlignment="Center" FontFamily="Vollkorn SC"/>
+                        </Button>
+
+                </Grid>
+            </Border>
+        </StackPanel>
+
+        <Border x:Name="RecomendationBorder" Grid.Row="1"
+                Padding="0,15,0,15">
+            
+        </Border>
+
+        <StackPanel Grid.Row="4">
+            <TextBlock Name="SelectFilms" 
+               Margin="10,15,0,0" 
+               FontSize="14" Foreground="#FFEBE5CD" FontFamily="Hyperspace_Cyrillic">
+            
+            <Run Text="Select * from" />
+            <Run Text="Фильмы" FontSize="28" FontWeight="Black"/>
+            <Run Text="limit 10 Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from  Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from  Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from" />
+            </TextBlock>
+            <Border Margin="10,0,10,10" MaxWidth="2400"
+            Style="{StaticResource BackgroundBorder}"
+            CornerRadius="7"
+            Height="300">
+                <ScrollViewer VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Auto">
+                    <StackPanel x:Name="FilmsPanel" VerticalAlignment="Center" HorizontalAlignment="Center" Orientation="Horizontal">
+                        
+                        
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+        </StackPanel>
+    </Grid>
+    </ScrollViewer>
+</Page>

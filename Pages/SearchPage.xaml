@@ -1,0 +1,29 @@
+﻿<Page x:Class="FilmReview.Pages.SearchPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:adv="clr-namespace:FilmReview.UiElements"
+      xmlns:local="clr-namespace:FilmReview.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="1000" d:DesignWidth="800"
+      Title="SearchPage">
+    <Grid Margin="30">
+        <TextBlock Name="SelectGenres" Margin="10,15,0,0" FontSize="14" Foreground="#FFEBE5CD" FontFamily="Hyperspace_Cyrillic">
+        <Run Text="Select" />
+        <Run Name="GenresTextBlock" Text="Жанр" FontSize="28" FontWeight="Black"/>
+        <Run Text="from" />
+        <Run Text="Фильмы" FontSize="28" FontWeight="Black"/>
+        <Run Text="Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from Select * from" />
+        </TextBlock>
+        <ScrollViewer Margin="0,50,0,0" VerticalScrollBarVisibility="Auto">
+            <Grid>
+                <Border Style="{StaticResource BackgroundBorder}" MaxWidth="1700" CornerRadius="7" Margin="10">
+                    <StackPanel x:Name="FilmGrid">
+                        
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </ScrollViewer>
+    </Grid>
+</Page>

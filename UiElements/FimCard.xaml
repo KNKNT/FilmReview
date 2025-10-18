@@ -1,0 +1,39 @@
+﻿<UserControl x:Class="FilmReview.UiElements.FimCard"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:FilmReview.UiElements"
+             mc:Ignorable="d" 
+             d:MaxHeight="280" d:MaxWidth="220" d:MinHeight="280" d:MinWidth="220" Margin="0,0,0,0">
+
+    <Grid>
+        <Border Width="220" Height="280"/>
+        <Border Height="250"
+                Width="1"
+                Background="#EBE5CD" 
+                HorizontalAlignment="Right"/>
+        <StackPanel>
+            <Image x:Name="FilmPoster"
+                   Source="https://upload.wikimedia.org/wikipedia/ru/thumb/b/b2/The_Batman_Poster.jpg/460px-The_Batman_Poster.jpg" 
+                   Stretch="UniformToFill"
+                   MouseDown="Image_MouseDown"
+                   Cursor="Hand"
+                   Margin="0,15,0,0"
+                   Height="210"
+                   Width="140"/>
+            <TextBlock Name="FilmName"
+                       Text="Бетмен ыыыыыыыыыыы ываы"
+                       TextTrimming="CharacterEllipsis"
+                       Foreground="#EBE5CD" 
+                       FontSize="20"
+                       TextAlignment="Center" 
+                       HorizontalAlignment="Center" 
+                       FontWeight="Bold" 
+                       Height="55"
+                       Width="170"
+                       TextWrapping="Wrap"/>
+        </StackPanel>
+    </Grid>
+    
+</UserControl>
